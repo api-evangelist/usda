@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The US Department of Agriculture provides a suite of free public REST APIs covering agricultural statistics, food and nutrition data, market news, food safety inspection records, crop and vegetation monitoring, and geospatial services. APIs are accessed through api.data.gov and agency-specific portals, all requiring a free API key.
+The United States Department of Agriculture (USDA) operates a comprehensive set of public RESTful APIs that deliver a wide range of data, including agricultural statistics, food and nutrition information, market news, food safety inspection records, crop and vegetation monitoring, and extensive geospatial services. These APIs are hosted on api.data.gov and various agency-specific portals, and they require a free API key for access, enabling developers, researchers, and policymakers to integrate authoritative government data into applications and analyses.
 
 **Areas:** Agriculture · Food Safety · Nutrition · Statistics · Geospatial · Market News · Federal Government
 
@@ -90,13 +90,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Usda Agentic Access](https://apis.io/agentic-access/usda/usda-agentic-access/)
+- [USDA Agentic Access](https://apis.io/agentic-access/usda/usda-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
+- [BrandedFoodItem](https://apis.io/schemas/usda/usda-branded-food-item/)
+- [FoodListCriteria](https://apis.io/schemas/usda/usda-food-list-criteria/)
+- [FoodSearchCriteria](https://apis.io/schemas/usda/usda-food-search-criteria/)
 - [FoodData Central Food Item](https://apis.io/schemas/usda/usda-fooddata-central-food-item/)
+- [FoodsCriteria](https://apis.io/schemas/usda/usda-foods-criteria/)
+- [FoundationFoodItem](https://apis.io/schemas/usda/usda-foundation-food-item/)
+- [SurveyFoodItem](https://apis.io/schemas/usda/usda-survey-food-item/)
 
 #### JSON-LD (1)
 
@@ -114,8 +120,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Usda Fooddata Central Food Item Example](https://apis.io/examples/usda/usda-fooddata-central-food-item-example/)
-- [Usda Fooddata Central Food Search Example](https://apis.io/examples/usda/usda-fooddata-central-food-search-example/)
+- [USDA Fooddata Central Food Item Example](https://apis.io/examples/usda/usda-fooddata-central-food-item-example/)
+- [USDA Fooddata Central Food Search Example](https://apis.io/examples/usda/usda-fooddata-central-food-search-example/)
 
 #### Collections (1)
 
@@ -123,36 +129,43 @@ Postman and Open Collection request collections.
 
 - [Food Data Central FDC API](https://apis.io/collections/usda/open-usda-fdc-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [USDA Fdc Api Phrasing Overlay](https://apis.io/overlays/usda/usda-fdc-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [USDA — jsonschema rules](https://apis.io/rules/usda/usda-jsonschema-spectral-rules/)
+- [USDA API Rules](https://apis.io/rules/usda/usda-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Usda Authentication](https://apis.io/security/usda/usda-authentication/)
-- [Usda Domain Security](https://apis.io/security/usda/usda-domain-security/)
+- [USDA Authentication](https://apis.io/security/usda/usda-authentication/)
+- [USDA Domain Security](https://apis.io/security/usda/usda-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Usda Plans Pricing](https://apis.io/plans/usda/usda-plans-pricing/)
+- [USDA Plans Pricing](https://apis.io/plans/usda/usda-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Usda Rate Limits](https://apis.io/rate-limits/usda/usda-rate-limits/)
+- [USDA Rate Limits](https://apis.io/rate-limits/usda/usda-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Usda Finops](https://apis.io/finops/usda/usda-finops/)
+- [USDA Finops](https://apis.io/finops/usda/usda-finops/)
 
 ## Where to find this API
 
@@ -162,22 +175,21 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.ers.usda.gov/developer/)
 - [Pricing](https://api.data.gov/docs/developer-manual/)
 - [Blog](https://www.usda.gov/media/blog)
-- [Status](https://api.data.gov/status/)
 
 ## API Evangelist rating
 
-**Kin Score 32.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 55.2 |
+| Contract quality | 61.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 20.4** — agent-aware
+**Agent readiness 22.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -188,7 +200,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -200,8 +212,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Government & Public Sector
+**Regulatory alignment 10.8** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usda/](https://apis.io/providers/usda/).
 
